@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-02T06:56:50.610Z",
+ "generatedAt": "2026-12-03T11:38:49.722Z",
  "sources": [
   {
    "name": "Carrefour",
@@ -10,7 +10,7 @@
   {
    "name": "Personal Pay",
    "ok": true,
-   "count": 2
+   "count": 5
   }
  ],
  "discounts": [
@@ -25,7 +25,7 @@
    "validUntil": "2026-12-31",
    "auto": true,
    "origin": "Carrefour (oficial)",
-   "verified": "2026-12-02",
+   "verified": "2026-12-03",
    "source": "https://www.carrefour.com.ar/descuentos-bancarios",
    "note": "Todos los Jueves de Diciembre. Descuento aplicado en el acto. Tope de devolución $10.000. NO INCLUYE CARNICERÍA, FRUTAS, VERDURAS, ELECTROS, BAZAR, TEXTIL, OFERTÓN POR BUL"
   },
@@ -40,7 +40,7 @@
    "validUntil": "2026-12-31",
    "auto": true,
    "origin": "Carrefour (oficial)",
-   "verified": "2026-12-02",
+   "verified": "2026-12-03",
    "source": "https://www.carrefour.com.ar/descuentos-bancarios",
    "note": "Viernes de Diciembre. Acumulable con todas las promos ¡Sin Tope!. Ver exclusiones en el legal"
   },
@@ -55,7 +55,7 @@
    "validUntil": "2026-12-31",
    "auto": true,
    "origin": "Carrefour (oficial)",
-   "verified": "2026-12-02",
+   "verified": "2026-12-03",
    "source": "https://www.carrefour.com.ar/descuentos-bancarios",
    "note": "Todos los Sábados y Domingos de Diciembre. Acumulable con todas las promos ¡Sin Tope!. Ver exclusiones en el legal"
   },
@@ -70,7 +70,7 @@
    "validUntil": "2026-12-31",
    "auto": true,
    "origin": "Carrefour (oficial)",
-   "verified": "2026-12-02",
+   "verified": "2026-12-03",
    "source": "https://www.carrefour.com.ar/descuentos-bancarios",
    "note": "Todos los Sábados y Domingos de Diciembre. Acumulable con todas las promos ¡Sin Tope!. Ver exclusiones en el legal"
   },
@@ -85,7 +85,7 @@
    "validUntil": "2026-12-31",
    "auto": true,
    "origin": "Carrefour (oficial)",
-   "verified": "2026-12-02",
+   "verified": "2026-12-03",
    "source": "https://www.carrefour.com.ar/descuentos-bancarios",
    "note": "Lunes de Diciembre. No incluye electro ni carnicería"
   },
@@ -100,7 +100,7 @@
    "validUntil": "2026-12-31",
    "auto": true,
    "origin": "Carrefour (oficial)",
-   "verified": "2026-12-02",
+   "verified": "2026-12-03",
    "source": "https://www.carrefour.com.ar/descuentos-bancarios",
    "note": "Todos los Martes de Diciembre. No incluye carnicería, huevos de gallina, ni electro."
   },
@@ -115,7 +115,7 @@
    "validUntil": "2026-12-31",
    "auto": true,
    "origin": "Carrefour (oficial)",
-   "verified": "2026-12-02",
+   "verified": "2026-12-03",
    "source": "https://www.carrefour.com.ar/descuentos-bancarios",
    "note": "Todos los jueves de Diciembre. Exclusivo con dinero en cuenta. Mínimo de compra $20.000. Ver exclusiones en el legal"
   },
@@ -130,7 +130,7 @@
    "validUntil": "2026-12-31",
    "auto": true,
    "origin": "Carrefour (oficial)",
-   "verified": "2026-12-02",
+   "verified": "2026-12-03",
    "source": "https://www.carrefour.com.ar/descuentos-bancarios",
    "note": "Programando la entrega de tu pedido para los días Miércoles de Diciembre. Tope de devolución: $15.000. Según tu tarjeta o plan: de 20% a 35%."
   },
@@ -145,7 +145,7 @@
    "validUntil": "2026-12-31",
    "auto": true,
    "origin": "Carrefour (oficial)",
-   "verified": "2026-12-02",
+   "verified": "2026-12-03",
    "source": "https://www.carrefour.com.ar/descuentos-bancarios",
    "note": "Comprando los días Lunes, Miércoles, Viernes, Sábado y Domingos de Diciembre. Sin tope de reintegro"
   },
@@ -160,7 +160,7 @@
    "validUntil": "2026-12-31",
    "auto": true,
    "origin": "Carrefour (oficial)",
-   "verified": "2026-12-02",
+   "verified": "2026-12-03",
    "source": "https://www.carrefour.com.ar/descuentos-bancarios",
    "note": "Comprando los días Lunes, Miércoles, Viernes, Sábado y Domingos de Diciembre. Sin tope de reintegro"
   },
@@ -175,7 +175,7 @@
    "validUntil": "2026-12-31",
    "auto": true,
    "origin": "Carrefour (oficial)",
-   "verified": "2026-12-02",
+   "verified": "2026-12-03",
    "source": "https://www.carrefour.com.ar/descuentos-bancarios",
    "note": "Comprando los días Lunes, Miércoles, Viernes, Sábado y Domingos de Diciembre. Sin tope de reintegro"
   },
@@ -190,7 +190,7 @@
    "validUntil": "2026-12-31",
    "auto": true,
    "origin": "Carrefour (oficial)",
-   "verified": "2026-12-02",
+   "verified": "2026-12-03",
    "source": "https://www.carrefour.com.ar/descuentos-bancarios",
    "note": "Comprando los días Lunes, Miércoles, Viernes, Sábado y Domingos de Diciembre. Sin tope de reintegro"
   },
@@ -205,7 +205,7 @@
    "validUntil": "2026-12-31",
    "auto": true,
    "origin": "Carrefour (oficial)",
-   "verified": "2026-12-02",
+   "verified": "2026-12-03",
    "source": "https://www.carrefour.com.ar/descuentos-bancarios",
    "note": "Comprando los días Lunes, Miércoles, Viernes, Sábado y Domingos de Diciembre. Sin tope de reintegro"
   },
@@ -220,7 +220,7 @@
    "validUntil": "2026-12-31",
    "auto": true,
    "origin": "Carrefour (oficial)",
-   "verified": "2026-12-02",
+   "verified": "2026-12-03",
    "source": "https://www.carrefour.com.ar/descuentos-bancarios",
    "note": "Jueves de Diciembre. Tope de descuento de $8000 por semana"
   },
@@ -235,7 +235,7 @@
    "validUntil": "2026-12-31",
    "auto": true,
    "origin": "Carrefour (oficial)",
-   "verified": "2026-12-02",
+   "verified": "2026-12-03",
    "source": "https://www.carrefour.com.ar/descuentos-bancarios",
    "note": "Martes a Domingo de Diciembre. ¡Sin Tope!"
   },
@@ -250,7 +250,7 @@
    "validUntil": "2026-12-31",
    "auto": true,
    "origin": "Carrefour (oficial)",
-   "verified": "2026-12-02",
+   "verified": "2026-12-03",
    "source": "https://www.carrefour.com.ar/descuentos-bancarios",
    "note": "Martes a Domingo de Diciembre. ¡Sin Tope!"
   },
@@ -265,7 +265,7 @@
    "validUntil": "2026-12-31",
    "auto": true,
    "origin": "Carrefour (oficial)",
-   "verified": "2026-12-02",
+   "verified": "2026-12-03",
    "source": "https://www.carrefour.com.ar/descuentos-bancarios",
    "note": "Martes a Domingo de Diciembre. ¡Sin Tope!"
   },
@@ -280,7 +280,7 @@
    "validUntil": "2026-12-31",
    "auto": true,
    "origin": "Carrefour (oficial)",
-   "verified": "2026-12-02",
+   "verified": "2026-12-03",
    "source": "https://www.carrefour.com.ar/descuentos-bancarios",
    "note": "Martes a Domingo de Diciembre. ¡Sin Tope!"
   },
@@ -295,7 +295,7 @@
    "validUntil": "2026-12-31",
    "auto": true,
    "origin": "Carrefour (oficial)",
-   "verified": "2026-12-02",
+   "verified": "2026-12-03",
    "source": "https://www.carrefour.com.ar/descuentos-bancarios",
    "note": "Martes a Domingo de Diciembre. ¡Sin Tope!"
   },
@@ -310,7 +310,7 @@
    "validUntil": "2026-12-31",
    "auto": true,
    "origin": "Carrefour (oficial)",
-   "verified": "2026-12-02",
+   "verified": "2026-12-03",
    "source": "https://www.carrefour.com.ar/descuentos-bancarios",
    "note": "Martes a Domingo de Diciembre. ¡Sin Tope!"
   },
@@ -325,9 +325,54 @@
    "validUntil": "2026-12-31",
    "auto": true,
    "origin": "Personal Pay (oficial)",
-   "verified": "2026-12-02",
+   "verified": "2026-12-03",
    "source": "https://www.personal.com.ar/pay/beneficios",
    "note": "Cualquier QR escaneado desde Personal Pay, Tarjeta Visa Personal Pay, NFC desde Pagar sin contacto en la app (Android). 1 vez por semana"
+  },
+  {
+   "chain": "changomas",
+   "method": "Personal Pay",
+   "pct": 15,
+   "day": 0,
+   "cap": 0,
+   "min": 0,
+   "channel": "ambos",
+   "validUntil": "2026-12-31",
+   "auto": true,
+   "origin": "Personal Pay (oficial)",
+   "verified": "2026-12-03",
+   "source": "https://www.personal.com.ar/pay/beneficios",
+   "note": "Cualquier QR escaneado desde Personal Pay"
+  },
+  {
+   "chain": "changomas",
+   "method": "Personal Pay",
+   "pct": 15,
+   "day": 5,
+   "cap": 0,
+   "min": 0,
+   "channel": "ambos",
+   "validUntil": "2026-12-31",
+   "auto": true,
+   "origin": "Personal Pay (oficial)",
+   "verified": "2026-12-03",
+   "source": "https://www.personal.com.ar/pay/beneficios",
+   "note": "Cualquier QR escaneado desde Personal Pay"
+  },
+  {
+   "chain": "changomas",
+   "method": "Personal Pay",
+   "pct": 15,
+   "day": 6,
+   "cap": 0,
+   "min": 0,
+   "channel": "ambos",
+   "validUntil": "2026-12-31",
+   "auto": true,
+   "origin": "Personal Pay (oficial)",
+   "verified": "2026-12-03",
+   "source": "https://www.personal.com.ar/pay/beneficios",
+   "note": "Cualquier QR escaneado desde Personal Pay"
   },
   {
    "chain": "coto",
@@ -340,7 +385,7 @@
    "validUntil": "2026-12-31",
    "auto": true,
    "origin": "Personal Pay (oficial)",
-   "verified": "2026-12-02",
+   "verified": "2026-12-03",
    "source": "https://www.personal.com.ar/pay/beneficios",
    "note": "Tarjeta Visa Personal Pay"
   }
