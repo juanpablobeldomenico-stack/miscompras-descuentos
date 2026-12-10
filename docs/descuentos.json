@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-09T16:47:43.580Z",
+ "generatedAt": "2026-12-10T09:41:13.475Z",
  "sources": [
   {
    "name": "Carrefour",
@@ -326,7 +326,7 @@
    "validUntil": "2026-12-31",
    "auto": true,
    "origin": "Personal Pay (oficial)",
-   "verified": "2026-12-09",
+   "verified": "2026-12-10",
    "source": "https://www.personal.com.ar/pay/beneficios",
    "note": "Cualquier QR escaneado desde Personal Pay, Tarjeta Visa Personal Pay, NFC desde Pagar sin contacto en la app (Android). 1 vez por semana"
   },
@@ -341,7 +341,7 @@
    "validUntil": "2026-12-31",
    "auto": true,
    "origin": "Personal Pay (oficial)",
-   "verified": "2026-12-09",
+   "verified": "2026-12-10",
    "source": "https://www.personal.com.ar/pay/beneficios",
    "note": "Cualquier QR escaneado desde Personal Pay"
   },
@@ -356,7 +356,7 @@
    "validUntil": "2026-12-31",
    "auto": true,
    "origin": "Personal Pay (oficial)",
-   "verified": "2026-12-09",
+   "verified": "2026-12-10",
    "source": "https://www.personal.com.ar/pay/beneficios",
    "note": "Cualquier QR escaneado desde Personal Pay"
   },
@@ -371,7 +371,7 @@
    "validUntil": "2026-12-31",
    "auto": true,
    "origin": "Personal Pay (oficial)",
-   "verified": "2026-12-09",
+   "verified": "2026-12-10",
    "source": "https://www.personal.com.ar/pay/beneficios",
    "note": "Cualquier QR escaneado desde Personal Pay"
   },
@@ -386,7 +386,7 @@
    "validUntil": "2026-12-31",
    "auto": true,
    "origin": "Personal Pay (oficial)",
-   "verified": "2026-12-09",
+   "verified": "2026-12-10",
    "source": "https://www.personal.com.ar/pay/beneficios",
    "note": "Tarjeta Visa Personal Pay"
   }
